@@ -1,0 +1,2615 @@
+[
+  {
+    "_id": 2694490,
+    "titulo": "Path of Exile 2",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "11 DIC 2026",
+    "url": "https://store.steampowered.com/app/2694490/",
+    "descripcion": "Path of Exile 2 es un RPG de acción de nueva generación creado por Grinding Gear Games, con un modo cooperativo de hasta seis jugadores. Años después de los acontecimientos de Path of Exile, regresarás al oscuro mundo de Wraeclast para acabar con la corrupción que se está extendiendo.",
+    "etiquetas": [
+      "Rol de acción",
+      "Hack and slash",
+      "Rol",
+      "Botín",
+      "Isométricos",
+      "MMORPG",
+      "Tipo «Dark Souls»",
+      "Fantasía oscura"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 86,
+      "total_resenas": 6254,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 730,
+    "titulo": "Counter-Strike 2",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "21 AGO 2012",
+    "url": "https://store.steampowered.com/app/730/",
+    "descripcion": "Durante las dos últimas décadas, Counter‑Strike ha proporcionado una experiencia competitiva de primer nivel para los millones de jugadores de todo el mundo que contribuyeron a darle forma. Ahora el próximo capítulo en la historia de CS está a punto de comenzar. Hablamos de Counter‑Strike 2.",
+    "etiquetas": [
+      "FPS",
+      "Disparos",
+      "Multijugador",
+      "Competitivos",
+      "Acción",
+      "Basados en equipos",
+      "e-sports",
+      "Tácticos"
+    ],
+    "plataformas": [
+      "Windows",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 88,
+      "total_resenas": 358938,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 570,
+    "titulo": "Dota 2",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "9 JUL 2013",
+    "url": "https://store.steampowered.com/app/570/",
+    "descripcion": "Cada día, millones de jugadores de todo el mundo entran en batalla como uno de los más de cien héroes de Dota. Y no importa si es su décima hora de juego o la milésima, siempre hay algo nuevo que descubrir.",
+    "etiquetas": [
+      "Free to Play",
+      "MOBA",
+      "Multijugador",
+      "Estrategia",
+      "e-sports",
+      "Basados en equipos",
+      "Competitivos",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 90,
+      "total_resenas": 123626,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 578080,
+    "titulo": "PUBG: BATTLEGROUNDS",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "21 DIC 2017",
+    "url": "https://store.steampowered.com/app/578080/",
+    "descripcion": "¡PUBG: BATTLEGROUNDS, el shooter con mucho que perder y todo que ganar que empezó el boom de los Battle Royale, es gratuito! Aterriza en mapas muy diversos, saquea armas y suministros únicos, y sobrevive en una zona menguante en la que cada turno podría ser el último.",
+    "etiquetas": [
+      "Supervivencia",
+      "Disparos",
+      "Battle Royale",
+      "Multijugador",
+      "FPS",
+      "JcJ",
+      "Disparos en tercera persona",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 75,
+      "total_resenas": 46693,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4150720,
+    "titulo": "PUKEY GODDESS SHOT TRICK",
+    "categoria_id": "cat_indie",
+    "fecha_lanzamiento": "8 DIC 2026",
+    "url": "https://store.steampowered.com/app/4150720/",
+    "descripcion": "Juega a una ruleta rusa de chupitos con una diablilla que siente por ti un amor de los que matan. Se trata de un juego de supervivencia donde o provocas que ella vomite su alma o será la tuya la que potes. Cuanto más bebas, más reglas podrás saltarte... te lo pasarás de muerte.",
+    "etiquetas": [
+      "Apuestas",
+      "Anime",
+      "Demonios",
+      "Finales múltiples",
+      "Indie",
+      "Hentai",
+      "Roguelite",
+      "Terror psicológico"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 8.49,
+      "precio_final": 8.49,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 98,
+      "total_resenas": 1224,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4262460,
+    "titulo": "ROB RUN",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "4 NOV 2026",
+    "url": "https://store.steampowered.com/app/4262460/",
+    "descripcion": "ROB RUN es un sandbox criminal brutal con miles de jugadores. Ábrete paso por encima de todos a base de esfuerzo, mugre y lucha. Escapa de la miseria cueste lo que cueste.",
+    "etiquetas": [
+      "Acceso anticipado",
+      "Multijugador",
+      "Disparos y extracción",
+      "Crimen",
+      "Sandbox",
+      "Supervivencia",
+      "Mundo abierto",
+      "Disparos y botín"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Variadas",
+      "porcentaje_positivo": 63,
+      "total_resenas": 8024,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 230410,
+    "titulo": "Warframe",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "25 MAR 2013",
+    "url": "https://store.steampowered.com/app/230410/",
+    "descripcion": "Despierta como un guerrero imparable y lucha junto a tus amigos en este juego de acción gratuito en línea y basado en historias.",
+    "etiquetas": [
+      "Free to Play",
+      "Disparos y botín",
+      "Rol de acción",
+      "Disparos en tercera persona",
+      "Acción",
+      "Rol",
+      "Tercera persona",
+      "Multijugador masivo"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 95,
+      "total_resenas": 33163,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2272360,
+    "titulo": "Warhammer 40,000: Dawn of War IV",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "3 DIC 2026",
+    "url": "https://store.steampowered.com/app/2272360/",
+    "descripcion": "Regresa a las raíces de esta serie de estrategia en tiempo real con un modo de juego muy satisfactorio. ¡Comanda 4 facciones únicas de Warhammer 40,000, con Adeptus Mechanicus por 1.ª vez! Lucha en 70+ misiones de campaña épicas y en los modos rejugables Batalla final, Escaramuza y multijugador.",
+    "etiquetas": [
+      "Estrategia",
+      "ETR",
+      "Cooperativos",
+      "ETR de acción",
+      "Tácticas en tiempo real",
+      "3D",
+      "Cinematográficos",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 149.0,
+      "precio_final": 149.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 88,
+      "total_resenas": 209,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2767030,
+    "titulo": "Marvel Rivals",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "5 DIC 2024",
+    "url": "https://store.steampowered.com/app/2767030/",
+    "descripcion": "¡Marvel Rivals es un juego de disparos de JcJ por equipos de superhéroes! Reúne un equipo de personajes de Marvel y combina sus poderes para idear infinitas estrategias y habilidades de agrupación, y lucha en campos de batalla destruibles y en constante cambio a lo largo del universo de Marvel.",
+    "etiquetas": [
+      "Free to Play",
+      "Multijugador",
+      "Disparos de héroe",
+      "Disparos en tercera persona",
+      "Superhéroes",
+      "Contenido sexual",
+      "JcJ",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 79,
+      "total_resenas": 17569,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3393110,
+    "titulo": "AION 2",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "5 OCT 2026",
+    "url": "https://store.steampowered.com/app/3393110/",
+    "descripcion": "Tu saga continúa en la Temporada 2. Descubre la nueva clase, el luchador, que domina con embestidas implacables y combos rápidos, y acumula Ira para liberar desenfrenos. También habrá nuevas expediciones y mazmorras de Trascendencia, la capa del Abismo Intermedio y la nueva función de vivienda",
+    "etiquetas": [
+      "Free to Play",
+      "Contenido sexual",
+      "Inteligencia artificial",
+      "MMORPG",
+      "Personalización de personajes",
+      "Mundo abierto",
+      "Multijugador masivo",
+      "Aventura"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 73,
+      "total_resenas": 3833,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3240220,
+    "titulo": "Grand Theft Auto V Enhanced",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "4 MAR 2025",
+    "url": "https://store.steampowered.com/app/3240220/",
+    "descripcion": "Disfruta de los superventas del entretenimiento Grand Theft Auto V y Grand Theft Auto Online, ahora mejorados para una nueva generación, con impresionantes gráficos, carga más rápida, audio 3D y mucho más, además de contenido exclusivo para los jugadores de GTA Online.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Contenido sexual",
+      "Acción",
+      "Multijugador",
+      "Crimen",
+      "Disparos",
+      "Tercera persona",
+      "Aventura"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 110.9,
+      "precio_final": 55.45,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 92,
+      "total_resenas": 11205,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1172470,
+    "titulo": "Apex Legends™",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "4 NOV 2020",
+    "url": "https://store.steampowered.com/app/1172470/",
+    "descripcion": "Apex Legends es el galardonado juego gratuito de acción en primera persona de Respawn Entertainment. Domina un elenco creciente de leyendas con potentes habilidades. Juego estratégico basado en pelotones y jugabilidad innovadora en la nueva evolución del Battle Royale y la acción en primera persona.",
+    "etiquetas": [
+      "Free to Play",
+      "Multijugador",
+      "Battle Royale",
+      "FPS",
+      "Disparos",
+      "Primera persona",
+      "JcJ",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 83,
+      "total_resenas": 30778,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 381210,
+    "titulo": "Dead by Daylight",
+    "categoria_id": "cat_otros",
+    "fecha_lanzamiento": "14 JUN 2016",
+    "url": "https://store.steampowered.com/app/381210/",
+    "descripcion": "10 años de terror. 10 años de sustos y huidas. 10 años de sacrificios brutales y escapatorias emocionantes. Dead by Daylight es un juego de horror de multijugador (4 contra 1) en el que un jugador representa el rol del asesino despiadado y los 4 restantes juegan como supervivientes",
+    "etiquetas": [
+      "Terror",
+      "Multijugador",
+      "Supervivencia / Terror",
+      "Sangrientos",
+      "Cooperativos en línea",
+      "Cooperativos",
+      "Supervivencia",
+      "Basados en equipos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 52.0,
+      "precio_final": 20.8,
+      "descuento_pct": 60,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 88,
+      "total_resenas": 39079,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 5275590,
+    "titulo": "Dirt Town",
+    "categoria_id": "cat_simulacion",
+    "fecha_lanzamiento": "4 DIC 2026",
+    "url": "https://store.steampowered.com/app/5275590/",
+    "descripcion": "Use incredible physics to create roads by pushing dirt, felling trees, moving rocks, hauling gravel. Dig a pit for resources, build a race track for the dirt bike! Get paid and buy more machines. Multiplayer for up to four players",
+    "etiquetas": [
+      "Simulación",
+      "Física",
+      "Sandbox",
+      "Multijugador",
+      "Inteligencia artificial",
+      "Conducción",
+      "Construcción",
+      "Simulador de automóviles"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 54.99,
+      "precio_final": 43.99,
+      "descuento_pct": 20,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 95,
+      "total_resenas": 3101,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4080220,
+    "titulo": "EA SPORTS FC™ 27",
+    "categoria_id": "cat_deportes",
+    "fecha_lanzamiento": "24 SEP 2026",
+    "url": "https://store.steampowered.com/app/4080220/",
+    "descripcion": "Te damos la bienvenida a The World's Game en EA SPORTS FC™ 27. Adéntrate en The Grounds, un espacio de juego donde las calles se encuentran con el estadio, y siente un mayor control en cada modo, ya que las innovaciones impulsadas por la comunidad ofrecen una jugabilidad más fiel al fútbol.",
+    "etiquetas": [
+      "Deportes",
+      "Fútbol",
+      "Multijugador",
+      "Un jugador",
+      "Mundo abierto",
+      "Cooperativos locales",
+      "Cooperativos en línea",
+      "Inteligencia artificial"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 379.0,
+      "precio_final": 151.6,
+      "descuento_pct": 60,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Variadas",
+      "porcentaje_positivo": 49,
+      "total_resenas": 1373,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2399830,
+    "titulo": "ARK: Survival Ascended",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "25 OCT 2023",
+    "url": "https://store.steampowered.com/app/2399830/",
+    "descripcion": "¡Ark se reinventa desde cero en esta próxima generación de tecnología de videojuegos con Unreal Engine 5! Forma una tribu, domestica y cría cientos de dinosaurios únicos y criaturas primitivas, exploran, cree, construyen y luchan hasta la cima de la cadena alimentaria. ¡Tu nuevo mundo te espera!",
+    "etiquetas": [
+      "Supervivencia",
+      "Mundo abierto",
+      "Multijugador",
+      "Dinosaurios",
+      "Construcción de bases",
+      "Fabricación",
+      "Construcción",
+      "Aventura"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 170.0,
+      "precio_final": 42.5,
+      "descuento_pct": 75,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 71,
+      "total_resenas": 7228,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2288340,
+    "titulo": "ACE COMBAT 8: WINGS OF THEVE",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "1 OCT 2026",
+    "url": "https://store.steampowered.com/app/2288340/",
+    "descripcion": "Supera desafíos y reclama tu sitio entre los ases del aire. Usa poderosas armas en intensos combates aéreos para dominar el campo de batalla. Descubre un formidable modo Campaña con misiones de alto riesgo que en las que tomarás decisiones difíciles, pero también forjarás vínculos con tu escuadrón.",
+    "etiquetas": [
+      "Vuelo",
+      "Acción",
+      "Disparos",
+      "Militares",
+      "Gran banda sonora",
+      "Combate con vehículos",
+      "Buena trama",
+      "Cinematográficos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 187.5,
+      "precio_final": 131.25,
+      "descuento_pct": 30,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 93,
+      "total_resenas": 291,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3764200,
+    "titulo": "Resident Evil Requiem",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "26 FEB 2026",
+    "url": "https://store.steampowered.com/app/3764200/",
+    "descripcion": "Réquiem por los muertos, pesadilla para los vivos. Escapa de la muerte en una experiencia de infarto que te estremecerá.",
+    "etiquetas": [
+      "Supervivencia / Terror",
+      "Terror",
+      "Zombis",
+      "Disparos en tercera persona",
+      "Acción",
+      "FPS",
+      "Primera persona",
+      "Un jugador"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 191.0,
+      "precio_final": 108.87,
+      "descuento_pct": 43,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 98,
+      "total_resenas": 8496,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2208920,
+    "titulo": "Assassin's Creed Valhalla",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "6 DIC 2022",
+    "url": "https://store.steampowered.com/app/2208920/",
+    "descripcion": "Assassin's Creed Valhalla es un juego de acción y aventura en el que eres un guerrero vikingo que ha crecido escuchando historias de batallas y gloria. Explora un dinámico mundo abierto ambientado en el brutal trasfondo de la Alta Edad Media inglesa.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Vikingos",
+      "Acción y aventura",
+      "Rol",
+      "Marítimos",
+      "Exploración",
+      "Mitología",
+      "Históricos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 199.99,
+      "precio_final": 19.99,
+      "descuento_pct": 90,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 83,
+      "total_resenas": 1952,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 361420,
+    "titulo": "ASTRONEER",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "5 FEB 2019",
+    "url": "https://store.steampowered.com/app/361420/",
+    "descripcion": "Interactúa con extraños mundos nuevos de una forma única y táctil, moldeando el entorno con tus manos como si fuera arcilla. Construye tu base, domina la gestión de recursos, automatiza tus líneas de producción y más a medida que descubres los misterios del universo a solas o con amigos.",
+    "etiquetas": [
+      "Multijugador",
+      "Supervivencia en mundo abierto",
+      "Mundo abierto",
+      "Espacio",
+      "Supervivencia",
+      "Exploración",
+      "Construcción de bases",
+      "Cooperativos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 63.0,
+      "precio_final": 6.3,
+      "descuento_pct": 90,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 95,
+      "total_resenas": 3564,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 108600,
+    "titulo": "Project Zomboid",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "8 NOV 2013",
+    "url": "https://store.steampowered.com/app/108600/",
+    "descripcion": "Project Zomboid is the ultimate in zombie survival. Alone or in MP: you loot, build, craft, fight, farm and fish in a struggle to survive. A hardcore RPG skillset, a vast map, massively customisable sandbox and a cute tutorial raccoon await the unwary. So how will you die? All it takes is a bite..",
+    "etiquetas": [
+      "Supervivencia",
+      "Zombis",
+      "Mundo abierto",
+      "Multijugador",
+      "Supervivencia en mundo abierto",
+      "Sandbox",
+      "Posapocalípticos",
+      "Cooperativos"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 59.99,
+      "precio_final": 35.99,
+      "descuento_pct": 40,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 97,
+      "total_resenas": 50744,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1888160,
+    "titulo": "ARMORED CORE™ VI FIRES OF RUBICON™",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "24 AGO 2023",
+    "url": "https://store.steampowered.com/app/1888160/",
+    "descripcion": "Un nuevo juego de acción inspirado en el concepto de la serie ARMORED CORE que aprovecha el conocimiento adquirido durante el desarrollo de los últimos juegos de acción de FromSoftware.",
+    "etiquetas": [
+      "Mechas",
+      "Personalización de personajes",
+      "Acción",
+      "Robots",
+      "Tercera persona",
+      "Combate",
+      "De ritmo rápido",
+      "Tipo «Dark Souls»"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 182.5,
+      "precio_final": 91.25,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 96,
+      "total_resenas": 781,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4115450,
+    "titulo": "Phantom Blade Zero",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "28 OCT 2026",
+    "url": "https://store.steampowered.com/app/4115450/",
+    "descripcion": "S-GAME presenta Phantom Blade Zero, un juego hecho en Unreal Engine 5 que combina narrativa «wuxia» y acción frenética. Ponte en la piel de Soul, un guerrero al que le quedan 66 días de vida. Enfréntate a asesinos, revela conspiraciones y defiende tus valores a muerte.",
+    "etiquetas": [
+      "Rol de acción",
+      "Wuxia",
+      "Artes marciales",
+      "Acción",
+      "Hack and slash",
+      "Un jugador",
+      "Tipo «Dark Souls»",
+      "Fantasía oscura"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 169.99,
+      "precio_final": 169.99,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 97,
+      "total_resenas": 708,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 534380,
+    "titulo": "Dying Light 2 Stay Human: Reloaded Edition",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "3 FEB 2022",
+    "url": "https://store.steampowered.com/app/534380/",
+    "descripcion": "La humanidad libra una batalla perdida contra el virus. Descubre un mundo abierto posapocalíptico gobernado por hordas de zombis y usa el parkour y tus habilidades de combate para sobrevivir. Recorre la ciudad libremente durante el día, pero ten cuidado con los infectados que deambulan de noche.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Cooperativos",
+      "Zombis",
+      "Parkour",
+      "Multijugador",
+      "Terror",
+      "Sangrientos",
+      "Posapocalípticos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 199.0,
+      "precio_final": 19.9,
+      "descuento_pct": 90,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 87,
+      "total_resenas": 4427,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3797790,
+    "titulo": "Abyssal Lapidary",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "9 DIC 2026",
+    "url": "https://store.steampowered.com/app/3797790/",
+    "descripcion": "En el juego de gestión Abyssal Lapidary, heredas una joyería venida a menos. Atiende a todo tipo de clientes de la ciudad subterránea, evalúa y extrae minerales, talla gemas y crea joyas. Devuelve el prestigio a la tienda mientras desentierras terribles secretos ocultos en lo hondo de los estratos.",
+    "etiquetas": [
+      "Simulador de trabajo",
+      "Lovecraftianos",
+      "Fabricación",
+      "Rol",
+      "Gestión de tiendas",
+      "Simulador inmersivo",
+      "Recolectatlón",
+      "Misterio"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 40.49,
+      "precio_final": 35.63,
+      "descuento_pct": 12,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 81,
+      "total_resenas": 616,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1030300,
+    "titulo": "Hollow Knight: Silksong",
+    "categoria_id": "cat_indie",
+    "fecha_lanzamiento": "4 SEP 2025",
+    "url": "https://store.steampowered.com/app/1030300/",
+    "descripcion": "¡Descubre un vasto reino embrujado en Hollow Knight: Silksong! Explora, lucha y sobrevive mientras asciendes a la cima de un vasto reino gobernado por la seda y el canto.",
+    "etiquetas": [
+      "Metroidvania",
+      "Implacables",
+      "Indie",
+      "Gran banda sonora",
+      "Tipo «Dark Souls»",
+      "2D",
+      "Un jugador",
+      "Plataformas"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 43.0,
+      "precio_final": 32.25,
+      "descuento_pct": 25,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 98,
+      "total_resenas": 36490,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 359550,
+    "titulo": "Tom Clancy's Rainbow Six Siege",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "1 DIC 2015",
+    "url": "https://store.steampowered.com/app/359550/",
+    "descripcion": "Tom Clancy's Rainbow Six Siege es un shooter táctico, de élite y por equipos donde una planificación y una ejecución cuidadosas son la clave para ganar.",
+    "etiquetas": [
+      "FPS",
+      "JcJ",
+      "Multijugador",
+      "Disparos",
+      "Tácticos",
+      "e-sports",
+      "Competitivos",
+      "Cooperativos en línea"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 89,
+      "total_resenas": 48105,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4435490,
+    "titulo": "Call of Duty®: Modern Warfare® 4",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "22 OCT 2026",
+    "url": "https://store.steampowered.com/app/4435490/",
+    "descripcion": "La guerra estalla en la península de Corea cuando Corea del Norte lanza una invasión a gran escala que amenaza con desestabilizar el mundo en Call of Duty®: Modern Warfare® 4.",
+    "etiquetas": [
+      "Disparos",
+      "Acción",
+      "FPS",
+      "Multijugador",
+      "Un jugador",
+      "Primera persona",
+      "Buena trama",
+      "Cinematográficos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 299.0,
+      "precio_final": 299.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 76,
+      "total_resenas": 246,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1478500,
+    "titulo": "Big Walk",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "4 AGO 2026",
+    "url": "https://store.steampowered.com/app/1478500/",
+    "descripcion": "Pasa el rato con tus amigos y perdeos en un mundo enorme. Una caminata cooperativa en línea de los creadores de Untitled Goose Game.",
+    "etiquetas": [
+      "Campañas cooperativas",
+      "Puzles",
+      "Exploración",
+      "Mundo abierto",
+      "Multijugador",
+      "Aventura",
+      "Relajantes",
+      "Divertidos"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 44.99,
+      "precio_final": 33.74,
+      "descuento_pct": 25,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 96,
+      "total_resenas": 1318,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3156770,
+    "titulo": "Witchfire",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "23 SEP 2024",
+    "url": "https://store.steampowered.com/app/3156770/",
+    "descripcion": "Witchfire es un RPG de disparos en primera persona en el que te abrirás paso por un mundo de tétrica fantasía en la piel de un cazador de brujas que se embarca en una última misión para salvar su alma.",
+    "etiquetas": [
+      "FPS",
+      "Fantasía oscura",
+      "Roguelite",
+      "Disparos",
+      "Rol",
+      "Tipo «Dark Souls»",
+      "Acceso anticipado",
+      "JcE"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 77.0,
+      "precio_final": 53.9,
+      "descuento_pct": 30,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 91,
+      "total_resenas": 18025,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 252490,
+    "titulo": "Rust",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "8 FEB 2018",
+    "url": "https://store.steampowered.com/app/252490/",
+    "descripcion": "En Rust, el único propósito es sobrevivir. Todo lo que te rodea quiere liquidarte: la fauna de la isla, los demás habitantes, el entorno y otros supervivientes. Haz lo que sea para ver la luz de un nuevo día.",
+    "etiquetas": [
+      "Supervivencia",
+      "Fabricación",
+      "Multijugador",
+      "Mundo abierto",
+      "Supervivencia en mundo abierto",
+      "Construcción",
+      "JcJ",
+      "Sandbox"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 90.0,
+      "precio_final": 45.0,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 91,
+      "total_resenas": 44665,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2246340,
+    "titulo": "Monster Hunter Wilds",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "27 FEB 2025",
+    "url": "https://store.steampowered.com/app/2246340/",
+    "descripcion": "Siente la fuerza desbocada, salvaje e imparable de la naturaleza en entornos que se transforman drásticamente de un momento a otro. Esta es una historia de monstruos y humanos, y sus dificultades para coexistir en armonía en un mundo de dualidades.",
+    "etiquetas": [
+      "Caza",
+      "Acción",
+      "Multijugador",
+      "Cooperativos en línea",
+      "Cooperativos",
+      "Personalización de personajes",
+      "Mundo abierto",
+      "Dragones"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 109.0,
+      "precio_final": 81.75,
+      "descuento_pct": 25,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 78,
+      "total_resenas": 4389,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 261550,
+    "titulo": "Mount & Blade II: Bannerlord",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "25 OCT 2022",
+    "url": "https://store.steampowered.com/app/261550/",
+    "descripcion": "A strategy/action RPG. Create a character, engage in diplomacy, craft, trade and conquer new lands in a vast medieval sandbox. Raise armies to lead into battle and command and fight alongside your troops in massive real-time battles using a deep but intuitive skill-based combat system.",
+    "etiquetas": [
+      "Medievales",
+      "Estrategia",
+      "Mundo abierto",
+      "Rol",
+      "Bélicos",
+      "Multijugador",
+      "Sandbox",
+      "Un jugador"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 124.99,
+      "precio_final": 49.99,
+      "descuento_pct": 60,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 91,
+      "total_resenas": 3381,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 552990,
+    "titulo": "World of Warships",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "15 NOV 2017",
+    "url": "https://store.steampowered.com/app/552990/",
+    "descripcion": "Vive batallas navales emocionantes y forma una armada de más de 800 barcos de la primera mitad del siglo XX, desde sigilosos destructores hasta enormes acorazados. ¡Modifica el aspecto de tu barco, selecciona las mejoras que se adapten a tu estilo de juego y zarpa a la batalla con otros jugadores!",
+    "etiquetas": [
+      "Combate naval",
+      "Marítimos",
+      "Segunda Guerra Mundial",
+      "Multijugador masivo",
+      "Combate por turnos",
+      "Históricos",
+      "Realistas",
+      "Militares"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 91,
+      "total_resenas": 5659,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2828020,
+    "titulo": "Citystate Metropolis",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "10 DIC 2026",
+    "url": "https://store.steampowered.com/app/2828020/",
+    "descripcion": "El city-builder creativo, pragmático y sin límites. Crea una obra maestra de diseño urbano, una pequeña ciudad sostenible o una metrópolis futurista. Con edificios generados proceduralmente, zonificación sin cuadrícula y potentes herramientas de edición, todo es personalizable: la ciudad es tuya.",
+    "etiquetas": [
+      "Simulación",
+      "Construcción de ciudades",
+      "Construcción",
+      "Sandbox",
+      "Un jugador",
+      "Estrategia",
+      "Gestión",
+      "Casuales"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 59.99,
+      "precio_final": 59.99,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 85,
+      "total_resenas": 669,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2357570,
+    "titulo": "Overwatch®",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "10 AGO 2023",
+    "url": "https://store.steampowered.com/app/2357570/",
+    "descripcion": "Overwatch®, ¡UN FUTURO POR EL QUE VALE LA PENA LUCHAR! Overwatch® es un juego de acción por equipos, gratuito, siempre activo y en constante evolución que está ambientado en un futuro optimista en el que todas las partidas ofrecen contiendas definitivas 5c5 o 6c6.",
+    "etiquetas": [
+      "Free to Play",
+      "Disparos de héroe",
+      "FPS",
+      "Multijugador",
+      "Basados en equipos",
+      "Primera persona",
+      "Disparos en tercera persona",
+      "MOBA"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Variadas",
+      "porcentaje_positivo": 60,
+      "total_resenas": 16303,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 236390,
+    "titulo": "War Thunder",
+    "categoria_id": "cat_simulacion",
+    "fecha_lanzamiento": "15 AGO 2013",
+    "url": "https://store.steampowered.com/app/236390/",
+    "descripcion": "War Thunder es un juego de combate MMO gratuito de vehículos militares usados en la Segunda Guerra Mundial y la guerra de Corea. Lucha en grandes batallas de tierra, mar y aire con jugadores internacionales en un entorno en continuo desarrollo.",
+    "etiquetas": [
+      "Free to Play",
+      "Combate con vehículos",
+      "Simulación",
+      "Acción",
+      "Combate",
+      "Vuelo",
+      "RV",
+      "Segunda Guerra Mundial"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 84,
+      "total_resenas": 22279,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 8870,
+    "titulo": "BioShock Infinite: Legacy Edition",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "26 MAR 2013",
+    "url": "https://store.steampowered.com/app/8870/",
+    "descripcion": "Sé testigo de la belleza y el horror que mantienen a flote la ciudad voladora de Columbia en este emocionante juego de disparos en primera persona, en el que tu desesperada misión de rescate cambiará la realidad.",
+    "etiquetas": [
+      "Acción",
+      "Disparos",
+      "Primera persona",
+      "FPS",
+      "Un jugador",
+      "Buena trama",
+      "Aventura",
+      "Rol"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 49.95,
+      "precio_final": 17.48,
+      "descuento_pct": 65,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 98,
+      "total_resenas": 8212,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1407200,
+    "titulo": "World of Tanks",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "28 ABR 2021",
+    "url": "https://store.steampowered.com/app/1407200/",
+    "descripcion": "World of Tanks es un juego de acción táctico cuya jugabilidad varía según el tipo y el rol del vehículo elegido. Además de combates clásicos JcJ, hay modos competitivos y de clanes, eventos JcE y JcJcE y más. Tanto como si quieres dominar en batalla como fluir, la diversión está asegurada.",
+    "etiquetas": [
+      "Tanques",
+      "Combate con vehículos",
+      "JcJ",
+      "Multijugador",
+      "Tácticos",
+      "Free to Play",
+      "Militares",
+      "Bélicos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 79,
+      "total_resenas": 1570,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3768760,
+    "titulo": "007 First Light",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "26 MAY 2026",
+    "url": "https://store.steampowered.com/app/3768760/",
+    "descripcion": "Gánate el título. 007 First Light es una trepidante aventura de espías llena de acción creada por IO Interactive. Sigue a un joven e ingenioso a la par que temerario James Bond durante su etapa como recluta del programa de entrenamiento del MI6, vive los primeros pasos del espía más famoso del mundo",
+    "etiquetas": [
+      "Acción y aventura",
+      "Espionaje",
+      "Disparos en tercera persona",
+      "Sigilo",
+      "Buena trama",
+      "Un jugador",
+      "Cinematográficos",
+      "Disparos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 152.99,
+      "precio_final": 76.49,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 93,
+      "total_resenas": 727,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 996580,
+    "titulo": "Spyro™ Reignited Trilogy",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "3 SEP 2019",
+    "url": "https://store.steampowered.com/app/996580/",
+    "descripcion": "Las mismas llamas y la misma actitud abrasadora, pero mejorado y en alta definición. ¡Spyro vuelve en Spyro™ Reignited Trilogy! Reaviva la llama con las versiones remasterizadas de los juegos originales: Spyro™ the Dragon, Spyro™ 2 Ripto's Rage! y Spyro™ Year of the Dragon.",
+    "etiquetas": [
+      "Plataformas 3D",
+      "Aventura",
+      "Dragones",
+      "Versiones nuevas",
+      "Para toda la familia",
+      "Acción",
+      "Un jugador",
+      "Clásicos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 145.0,
+      "precio_final": 14.5,
+      "descuento_pct": 90,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 95,
+      "total_resenas": 939,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3751950,
+    "titulo": "Assassin's Creed Black Flag Resynced",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "9 JUL 2026",
+    "url": "https://store.steampowered.com/app/3751950/",
+    "descripcion": "Vuelve la emblemática aventura de piratas en solitario. Navega por el Caribe como Edward Kenway durante la edad de oro de la piratería en esta versión optimizada que presenta unos gráficos impresionantes, una mecánica de juego mejorada y nuevo contenido.",
+    "etiquetas": [
+      "Acción y aventura",
+      "Mundo abierto",
+      "Asesinos",
+      "Piratas",
+      "Sigilo",
+      "Combate naval",
+      "Exploración",
+      "Tercera persona"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 221.99,
+      "precio_final": 166.49,
+      "descuento_pct": 25,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 93,
+      "total_resenas": 975,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2916700,
+    "titulo": "Attack on Titan 3 / A.O.T. 3",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "9 DIC 2026",
+    "url": "https://store.steampowered.com/app/2916700/",
+    "descripcion": "Vive la historia de principio a fin en la obra cumbre de los juegos de Attack on Titan. La acción del EMT vuelve a mejorar para ofrecer los combates más emocionantes y con más estilo hasta la fecha",
+    "etiquetas": [
+      "Acción",
+      "Anime",
+      "Personalización de personajes",
+      "3D",
+      "Fantasía oscura",
+      "Bélicos",
+      "Sangrientos",
+      "Un jugador"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 260.0,
+      "precio_final": 260.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Variadas",
+      "porcentaje_positivo": 66,
+      "total_resenas": 1076,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3564740,
+    "titulo": "Where Winds Meet",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "14 NOV 2025",
+    "url": "https://store.steampowered.com/app/3564740/",
+    "descripcion": "Step into an open-world action-adventure RPG set in ancient China. Uncover the secrets of your own identity as you rise from a humble village wanderer to the sword master of the imperial capital. Learn martial arts and build your reputation as a hero or a bringer of chaos in this free wuxia world.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Free to Play",
+      "Multijugador",
+      "Un jugador",
+      "Rol de acción",
+      "Tipo «Dark Souls»",
+      "Personalización de personajes",
+      "Acción y aventura"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 91,
+      "total_resenas": 4352,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1361210,
+    "titulo": "Warhammer 40,000: Darktide",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "30 NOV 2022",
+    "url": "https://store.steampowered.com/app/1361210/",
+    "descripcion": "Recupera Tertium de las hordas de enemigos sanguinarios en este despiadado juego de disparos y acción salvaje. Warhammer 40,000: Darktide es la nueva experiencia cooperativa del galardonado equipo creador de la saga Vermintide. Mientras Tertium cae, los marginados se alzarán.",
+    "etiquetas": [
+      "Cooperativos",
+      "JcE",
+      "FPS",
+      "Basados en clases",
+      "Combate",
+      "Sangrientos",
+      "Violentos",
+      "Rol de acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 129.0,
+      "precio_final": 129.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 84,
+      "total_resenas": 1551,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3065800,
+    "titulo": "Marathon",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "5 MAR 2026",
+    "url": "https://store.steampowered.com/app/3065800/",
+    "descripcion": "Un mundo alienígena. Descarga tu consciencia en un armazón biocibernético en el shooter de ciencia ficción multijugador de Bungie. Enfréntate a las amenazas de Tau Ceti IV en brigada o en solitario. Con cada carrera, llegarás más lejos que tu último cuerpo.",
+    "etiquetas": [
+      "Disparos y extracción",
+      "JcJ",
+      "Multijugador",
+      "FPS",
+      "Ciencia ficción",
+      "Disparos",
+      "Futuristas",
+      "JcE"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 109.0,
+      "precio_final": 54.5,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 88,
+      "total_resenas": 568,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4126040,
+    "titulo": "Aniimo",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "15 SEP 2026",
+    "url": "https://store.steampowered.com/app/4126040/",
+    "descripcion": "Aniimo is a free-to-play, next-gen creature-catching open-world RPG. Explore the vast continent of Idyll, Twine with unique Aniimo, unlock new abilities. Travel to a sky-floating metropolis, meet other Pathfinders, and battle in exciting competitions. Choose your Aniimo and begin your epic journey!",
+    "etiquetas": [
+      "Mundo abierto",
+      "Coleccionista de criaturas",
+      "Inteligencia artificial",
+      "Multijugador",
+      "Aventura",
+      "Exploración",
+      "Free to Play",
+      "Rol"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 86,
+      "total_resenas": 1743,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1962663,
+    "titulo": "Call of Duty®: Warzone™",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "16 NOV 2022",
+    "url": "https://store.steampowered.com/app/1962663/",
+    "descripcion": "Te damos la bienvenida a Call of Duty®: Warzone™, la zona de combate masivo gratuita.",
+    "etiquetas": [
+      "Free to Play",
+      "FPS",
+      "Battle Royale",
+      "Multijugador",
+      "Disparos",
+      "Acción",
+      "Un jugador",
+      "Violentos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente negativas",
+      "porcentaje_positivo": 35,
+      "total_resenas": 3963,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2870790,
+    "titulo": "Dumpster Gang",
+    "categoria_id": "cat_simulacion",
+    "fecha_lanzamiento": "3 DIC 2026",
+    "url": "https://store.steampowered.com/app/2870790/",
+    "descripcion": "Ponte en la piel de una pandilla de mapaches traviesos en este caótico juego cooperativo de mundo abierto para 1-4 jugadores. Completa misiones disparatadas, roba todo lo que puedas llevar encima y burla a un implacable Exterminador decidido a enchironar a tu pandilla.",
+    "etiquetas": [
+      "Multijugador",
+      "Cooperativos en línea",
+      "Divertidos",
+      "Simulación",
+      "Física",
+      "Cooperativos",
+      "Exploración",
+      "Aventura"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 24.0,
+      "precio_final": 20.4,
+      "descuento_pct": 15,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 95,
+      "total_resenas": 1422,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2406770,
+    "titulo": "Bodycam",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "7 JUN 2024",
+    "url": "https://store.steampowered.com/app/2406770/",
+    "descripcion": "Bodycam es el primer FPS táctico multijugador con una vista real de la cámara corporal en Unreal Engine 5. Los combates cuerpo a cuerpo se sienten crudos y ruidosos. Cada ángulo, leyenda y viñeta importa. Juega Deathmatch, Team Deathmatch y Wingman en mapas fotorrealistas donde el juego en equipo.",
+    "etiquetas": [
+      "Acceso anticipado",
+      "FPS",
+      "Realistas",
+      "Tácticos",
+      "Multijugador",
+      "Disparos",
+      "Terror",
+      "Militares"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 73.0,
+      "precio_final": 73.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 86,
+      "total_resenas": 1902,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2186680,
+    "titulo": "Warhammer 40,000: Rogue Trader",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "7 DIC 2023",
+    "url": "https://store.steampowered.com/app/2186680/",
+    "descripcion": "Empieza tu aventura en el primer RPG clásico de ordenador ambientado en el despiadado 41.º milenio. Hazte Comerciante Independiente, heredero de una dinastía de audaces corsarios que gobiernan un imperio comercial y exploran los confines del Imperium.",
+    "etiquetas": [
+      "Rol",
+      "Las elecciones importan",
+      "Rol clásico",
+      "Estrategia por turnos",
+      "Personalización de personajes",
+      "Combate por turnos",
+      "Estrategia",
+      "Juegos de rol tácticos"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 99.0,
+      "precio_final": 24.75,
+      "descuento_pct": 75,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 96,
+      "total_resenas": 576,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 582660,
+    "titulo": "Black Desert",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "15 NOV 2017",
+    "url": "https://store.steampowered.com/app/582660/",
+    "descripcion": "Con más de 20 millones de aventureros, black Desert Online es un MMORPG de acción de mundo abierto. ¡Experimenta su intenso combate, enfréntante a Jefes mundiales, asedia castillos junto a tus amigos y mejora en diversas profesiones como pesca, comercio, manufactura, y cocina, entre otras!",
+    "etiquetas": [
+      "Sandbox",
+      "Rol de acción",
+      "Exploración",
+      "MMORPG",
+      "Bélicos",
+      "Medievales",
+      "JcJ",
+      "Fabricación"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 17.0,
+      "precio_final": 17.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 84,
+      "total_resenas": 4812,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4356430,
+    "titulo": "NBA 2K27",
+    "categoria_id": "cat_simulacion",
+    "fecha_lanzamiento": "3 SEP 2026",
+    "url": "https://store.steampowered.com/app/4356430/",
+    "descripcion": "La intensidad no para y la carrera nunca termina en NBA 2K27. Persigue la grandeza sin descanso en Mi CARRERA, MyTEAM y Mi NBA y haz realidad tus sueños de baloncesto.",
+    "etiquetas": [
+      "Deportes",
+      "Simulación",
+      "Baloncesto",
+      "3D",
+      "Apuestas",
+      "JcJ",
+      "Personalización de personajes",
+      "Cooperativos"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 145.0,
+      "precio_final": 145.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Variadas",
+      "porcentaje_positivo": 50,
+      "total_resenas": 4530,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1282100,
+    "titulo": "REMNANT II®",
+    "categoria_id": "cat_rpg",
+    "fecha_lanzamiento": "25 JUL 2023",
+    "url": "https://store.steampowered.com/app/1282100/",
+    "descripcion": "Remnant II® es la secuela del juego superventas Remnant: From the Ashes que enfrenta a los supervivientes de la humanidad contra nuevas criaturas mortíferas y jefes divinos en mundos aterradores.",
+    "etiquetas": [
+      "Tipo «Dark Souls»",
+      "Cooperativos",
+      "Acción",
+      "Disparos en tercera persona",
+      "Aventura",
+      "Rol",
+      "Disparos",
+      "Cooperativos en línea"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 149.0,
+      "precio_final": 14.9,
+      "descuento_pct": 90,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 89,
+      "total_resenas": 806,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1374490,
+    "titulo": "RuneScape: Dragonwilds",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "15 SEP 2026",
+    "url": "https://store.steampowered.com/app/1374490/",
+    "descripcion": "En Ashenfall, un continente olvidado de RuneScape, los dragones han despertado. Reúne, construye, mejora y crea en esta aventura cooperativa de supervivencia. Solo dominando las técnicas de supervivencia y revelando antiguos secretos podrás enfrentarte a la feroz Reina Dragona.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Supervivencia",
+      "Multijugador",
+      "Supervivencia en mundo abierto",
+      "Cooperativos",
+      "Cooperativos en línea",
+      "Fabricación",
+      "Construcción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 73.0,
+      "precio_final": 51.1,
+      "descuento_pct": 30,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 86,
+      "total_resenas": 701,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 553850,
+    "titulo": "HELLDIVERS™ 2",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "8 FEB 2024",
+    "url": "https://store.steampowered.com/app/553850/",
+    "descripcion": "La última línea de ataque de la galaxia. Alístate en los Helldivers y únete a la lucha por la libertad en una galaxia hostil en un juego de disparos en tercera persona rápido, frenético y feroz.",
+    "etiquetas": [
+      "Cooperativos en línea",
+      "JcE",
+      "Disparos en tercera persona",
+      "Multijugador",
+      "Disparos",
+      "Acción",
+      "Cooperativos",
+      "Ciencia ficción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 139.0,
+      "precio_final": 139.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 87,
+      "total_resenas": 17514,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 367520,
+    "titulo": "Hollow Knight",
+    "categoria_id": "cat_indie",
+    "fecha_lanzamiento": "24 FEB 2017",
+    "url": "https://store.steampowered.com/app/367520/",
+    "descripcion": "¡Forja tu propio camino en Hollow Knight! Una aventura épica a través de un vasto reino de insectos y héroes que se encuentra en ruinas. Explora cavernas tortuosas, combate contra criaturas corrompidas y entabla amistad con extraños insectos, todo en un estilo clásico en 2D dibujado a mano.",
+    "etiquetas": [
+      "Metroidvania",
+      "Plataformas",
+      "Tipo «Dark Souls»",
+      "Implacables",
+      "Gran banda sonora",
+      "2D",
+      "Indie",
+      "Un jugador"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 33.5,
+      "precio_final": 16.75,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 98,
+      "total_resenas": 51517,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2958130,
+    "titulo": "Jurassic World Evolution 3",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "21 OCT 2025",
+    "url": "https://store.steampowered.com/app/2958130/",
+    "descripcion": "Crea tu propio Jurassic World como nunca se ha hecho antes. Cuida de generaciones de impresionantes dinosaurios con la inclusión de las crías en esta nueva entrega.",
+    "etiquetas": [
+      "Simulación",
+      "Dinosaurios",
+      "Estrategia",
+      "Sandbox",
+      "Construcción de ciudades",
+      "Gestión",
+      "Secuelas",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 160.0,
+      "precio_final": 80.0,
+      "descuento_pct": 50,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 95,
+      "total_resenas": 672,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3159330,
+    "titulo": "Assassin’s Creed Shadows",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "19 MAR 2025",
+    "url": "https://store.steampowered.com/app/3159330/",
+    "descripcion": "¡Sumérgete en una épica historia de acción y aventura ambientada en el Japón feudal! Explora un fascinante mundo abierto durante una época turbulenta en la piel de una letal Assassin shinobi y un legendario y poderoso samurái.",
+    "etiquetas": [
+      "Acción y aventura",
+      "Mundo abierto",
+      "Ninjas",
+      "Samuráis",
+      "Sigilo",
+      "Asesinos",
+      "Combate",
+      "Acción"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 259.0,
+      "precio_final": 103.6,
+      "descuento_pct": 60,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Mayormente positivas",
+      "porcentaje_positivo": 78,
+      "total_resenas": 923,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4348910,
+    "titulo": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+    "categoria_id": "cat_simulacion",
+    "fecha_lanzamiento": "28 OCT 2026",
+    "url": "https://store.steampowered.com/app/4348910/",
+    "descripcion": "Gestiona una tienda ambientada en una estación espacial distópica. Fabrica, vende y trafica objetos de dudoso origen, aprende a manejar a las facciones y decide hasta dónde piensas llegar para sobrevivir. ¡Consigue tu propia tienda antes de que el alquiler te ponga en un aprieto!",
+    "etiquetas": [
+      "Gestión de tiendas",
+      "Simulación",
+      "Comercio",
+      "Ciberpunk",
+      "Gestión",
+      "Gestión de inventario",
+      "Fabricación",
+      "Economía"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 27.99,
+      "precio_final": 25.19,
+      "descuento_pct": 10,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 99,
+      "total_resenas": 286,
+      "nivel_confianza": "Bajo"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 227300,
+    "titulo": "Euro Truck Simulator 2",
+    "categoria_id": "cat_simulacion",
+    "fecha_lanzamiento": "12 OCT 2012",
+    "url": "https://store.steampowered.com/app/227300/",
+    "descripcion": "Travel across Europe as king of the road, a trucker who delivers important cargo across impressive distances! With dozens of cities to explore, your endurance, skill and speed will all be pushed to their limits.",
+    "etiquetas": [
+      "Conducción",
+      "Transportes",
+      "Simulación",
+      "Mundo abierto",
+      "Simulador de automóviles",
+      "Realistas",
+      "Modificables",
+      "Relajantes"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 49.99,
+      "precio_final": 49.99,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 98,
+      "total_resenas": 31118,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2668510,
+    "titulo": "Red Dead Redemption",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "29 OCT 2024",
+    "url": "https://store.steampowered.com/app/2668510/",
+    "descripcion": "Vive la historia del exforajido John Marston mientras busca a los últimos miembros vivos de la famosa banda de Van der Linde en el debut para PC del aclamado predecesor de Red Dead Redemption 2.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Vaqueros",
+      "Buena trama",
+      "Un jugador",
+      "Acción",
+      "Zombis",
+      "Acción y aventura",
+      "Disparos en tercera persona"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 185.0,
+      "precio_final": 74.0,
+      "descuento_pct": 60,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 97,
+      "total_resenas": 1168,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3008130,
+    "titulo": "Dying Light: The Beast",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "18 SEP 2025",
+    "url": "https://store.steampowered.com/app/3008130/",
+    "descripcion": "Eres Kyle Crane y buscas vengarte tras haber sufrido años de experimentos. Descubre un mundo abierto que mezcla la acción, la supervivencia y el terror mientras buscas a quien te convirtió en mitad bestia, mitad humano.",
+    "etiquetas": [
+      "Zombis",
+      "Mundo abierto",
+      "Multijugador",
+      "Parkour",
+      "Terror",
+      "Primera persona",
+      "Acción",
+      "Campañas cooperativas"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 199.0,
+      "precio_final": 89.55,
+      "descuento_pct": 55,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 94,
+      "total_resenas": 1719,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 7670,
+    "titulo": "BioShock™ (2007)",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "15 SEP 2016",
+    "url": "https://store.steampowered.com/app/7670/",
+    "descripcion": "BioShock es un shooter distinto a todos los que has jugado antes, lleno de armas y tácticas nunca vistas. Tendrás un completo arsenal a tu disposición: desde sencillos revólveres a lanzagranadas y lanzadores de productos químicos, pero también estarás obligado a modificar tu ADN para crear un arma mucho más mortífera: tú.",
+    "etiquetas": [
+      "FPS",
+      "Ambientales",
+      "Buena trama",
+      "Acción",
+      "Un jugador",
+      "Terror",
+      "Steampunk",
+      "Primera persona"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 49.95,
+      "precio_final": 9.99,
+      "descuento_pct": 80,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 97,
+      "total_resenas": 3358,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 2050650,
+    "titulo": "Resident Evil 4",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "24 ENE 2019",
+    "url": "https://store.steampowered.com/app/2050650/",
+    "descripcion": "Sobrevivir es solo el principio. Con una mecánica de juego modernizada, una historia reimaginada y unos gráficos espectacularmente detallados, Resident Evil 4 supone el renacimiento de un gigante del mundo de los videojuegos.",
+    "etiquetas": [
+      "Terror",
+      "Acción",
+      "Supervivencia / Terror",
+      "Disparos en tercera persona",
+      "Un jugador",
+      "Zombis",
+      "Buena trama",
+      "Supervivencia"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 109.0,
+      "precio_final": 27.25,
+      "descuento_pct": 75,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 99,
+      "total_resenas": 18514,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1867240,
+    "titulo": "WARDOGS",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "10 SEP 2026",
+    "url": "https://store.steampowered.com/app/1867240/",
+    "descripcion": "WARDOGS es un shooter de guerra total en primera persona que conjuga tiroteos tácticos y combate de armas combinadas con mecánicas de construcción y destrucción en un vasto campo de batalla tipo sandbox para hasta 100 jugadores.",
+    "etiquetas": [
+      "Acceso anticipado",
+      "FPS",
+      "Militares",
+      "Multijugador",
+      "Acción",
+      "Tácticos",
+      "JcJ",
+      "Realistas"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 89.99,
+      "precio_final": 71.99,
+      "descuento_pct": 20,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 82,
+      "total_resenas": 2217,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 438100,
+    "titulo": "VRChat",
+    "categoria_id": "cat_otros",
+    "fecha_lanzamiento": "1 FEB 2017",
+    "url": "https://store.steampowered.com/app/438100/",
+    "descripcion": "Join our growing community as you explore, play, and help craft the future of social VR. Create worlds and custom avatars. Welcome to VRChat.",
+    "etiquetas": [
+      "RV",
+      "Free to Play",
+      "Multijugador",
+      "Anime",
+      "Memes",
+      "Divertidos",
+      "Multijugador masivo",
+      "Primera persona"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 86,
+      "total_resenas": 11929,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4530370,
+    "titulo": "Football Manager 27",
+    "categoria_id": "cat_estrategia",
+    "fecha_lanzamiento": "10 NOV 2026",
+    "url": "https://store.steampowered.com/app/4530370/",
+    "descripcion": "Elige tu club y despliega tu plantilla. Fija tus tácticas como mánager de los mejores clubes de fútbol del mundo. FM27 da vida a tu visión futbolística en un universo que vive y respira fútbol, y que combina la estrategia con el juego de rol en el título de simulación deportiva definitivo.",
+    "etiquetas": [
+      "Gestión",
+      "Fútbol",
+      "Simulación",
+      "Deportes",
+      "e-sports",
+      "Estrategia",
+      "Tácticos",
+      "Realistas"
+    ],
+    "plataformas": [
+      "Windows",
+      "macOS"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 159.0,
+      "precio_final": 159.0,
+      "descuento_pct": 0,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 82,
+      "total_resenas": 4033,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1623730,
+    "titulo": "Palworld",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "9 JUL 2026",
+    "url": "https://store.steampowered.com/app/1623730/",
+    "descripcion": "Este es un juego multijugador de supervivencia en mundo abierto inmenso y original, en el que tendrás que hacerte con unas misteriosas criaturas llamadas Pals, capaces de combatir, construir, cultivar y trabajar en fábricas.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Supervivencia",
+      "Coleccionista de criaturas",
+      "Multijugador",
+      "Supervivencia en mundo abierto",
+      "Fabricación",
+      "Cooperativos en línea",
+      "Indie"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 63.0,
+      "precio_final": 44.1,
+      "descuento_pct": 30,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 96,
+      "total_resenas": 10871,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 440,
+    "titulo": "Team Fortress 2",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "10 OCT 2007",
+    "url": "https://store.steampowered.com/app/440/",
+    "descripcion": "Nueve clases diferentes ofrecen una amplia variedad de habilidades tácticas y personalidades. Constantemente actualizado con nuevos modos de juego, mapas, equipamiento y, lo que es más importante, ¡sombreros!",
+    "etiquetas": [
+      "Free to Play",
+      "Disparos de héroe",
+      "Multijugador",
+      "FPS",
+      "Disparos",
+      "Acción",
+      "Basados en clases",
+      "Divertidos"
+    ],
+    "plataformas": [
+      "Windows",
+      "Linux"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 0.0,
+      "precio_final": 0.0,
+      "descuento_pct": 0,
+      "es_gratuito": true
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 94,
+      "total_resenas": 65262,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 4001890,
+    "titulo": "How to Fish",
+    "categoria_id": "cat_accion",
+    "fecha_lanzamiento": "20 AGO 2026",
+    "url": "https://store.steampowered.com/app/4001890/",
+    "descripcion": "How To Fish es un simulador de pesca basado en la física para hasta 4 jugadores. Vas navegando y bebiendo cuando, de repente, te estrellas contra una islita. Tendrás que aprender a pescar para volver a casa.",
+    "etiquetas": [
+      "Multijugador",
+      "Cooperativos en línea",
+      "Cooperativos",
+      "Indie",
+      "Pesca",
+      "Disparos",
+      "Primera persona",
+      "Física"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 17.99,
+      "precio_final": 11.15,
+      "descuento_pct": 38,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 97,
+      "total_resenas": 4531,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 3357650,
+    "titulo": "PRAGMATA",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "16 ABR 2026",
+    "url": "https://store.steampowered.com/app/3357650/",
+    "descripcion": "Pragmata es un juego de acción y aventura de ciencia ficción de Capcom. Acompaña a Hugh, superviviente de una expedición trágica, y a Diana, una joven androide, mientras avanzan por una estación lunar dominada por una IA fuera de control para volver a la Tierra.",
+    "etiquetas": [
+      "Adorables",
+      "Ciencia ficción",
+      "Acción",
+      "Disparos en tercera persona",
+      "Divertidos",
+      "Aventura",
+      "Robots",
+      "Futuristas"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 164.0,
+      "precio_final": 108.24,
+      "descuento_pct": 34,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 99,
+      "total_resenas": 1183,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1174180,
+    "titulo": "Red Dead Redemption 2",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "5 DIC 2019",
+    "url": "https://store.steampowered.com/app/1174180/",
+    "descripcion": "Arthur Morgan y la banda de Van der Linde se ven obligados a huir. Con agentes federales y cazarrecompensas pisándoles los talones, la banda deberá atracar, robar y luchar para sobrevivir en su camino por el escabroso territorio.",
+    "etiquetas": [
+      "Mundo abierto",
+      "Buena trama",
+      "Vaqueros",
+      "Multijugador",
+      "Aventura",
+      "Acción",
+      "Realistas",
+      "Un jugador"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 404.9,
+      "precio_final": 129.32,
+      "descuento_pct": 68,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Extremadamente positivas",
+      "porcentaje_positivo": 97,
+      "total_resenas": 36947,
+      "nivel_confianza": "Alto"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  },
+  {
+    "_id": 1643320,
+    "titulo": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+    "categoria_id": "cat_aventura",
+    "fecha_lanzamiento": "20 NOV 2024",
+    "url": "https://store.steampowered.com/app/1643320/",
+    "descripcion": "Adéntrate en la Zona anómala de Chernóbil, un extenso mundo abierto donde anomalías, mutantes y rivales se interponen en tu camino. Explora, rapiña y trata de sobrevivir en esta tierra brutal y peligrosa, un entorno que evoluciona con cada renovación y que ahora se corona con la ACTUALIZACIÓN 2.0.",
+    "etiquetas": [
+      "Mundo abierto",
+      "FPS",
+      "Posapocalípticos",
+      "Supervivencia",
+      "Ambientales",
+      "Un jugador",
+      "Disparos",
+      "Exploración"
+    ],
+    "plataformas": [
+      "Windows"
+    ],
+    "precios": {
+      "moneda": "PEN",
+      "precio_original": 159.0,
+      "precio_final": 95.4,
+      "descuento_pct": 40,
+      "es_gratuito": false
+    },
+    "valoracion": {
+      "resumen_texto": "Muy positivas",
+      "porcentaje_positivo": 85,
+      "total_resenas": 1730,
+      "nivel_confianza": "Medio"
+    },
+    "fecha_extraccion": "2026-12-13T10:37:22Z"
+  }
+]

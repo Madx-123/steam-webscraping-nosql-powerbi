@@ -1,0 +1,58 @@
+[
+  {
+    "_id": "cat_accion",
+    "nombre": "Acción",
+    "slug": "accion",
+    "descripcion": "Videojuegos centrados en combate, reflejos y ritmo dinámico",
+    "url_filtro": "https://store.steampowered.com/tags/es/Acci%C3%B3n/?cc=pe"
+  },
+  {
+    "_id": "cat_rpg",
+    "nombre": "Rol (RPG)",
+    "slug": "rpg",
+    "descripcion": "Videojuegos enfocados en progresión de personajes y narrativa",
+    "url_filtro": "https://store.steampowered.com/tags/es/Rol/?cc=pe"
+  },
+  {
+    "_id": "cat_aventura",
+    "nombre": "Aventura",
+    "slug": "aventura",
+    "descripcion": "Videojuegos basados en exploración, historia y resolución de retos",
+    "url_filtro": "https://store.steampowered.com/tags/es/Aventura/?cc=pe"
+  },
+  {
+    "_id": "cat_estrategia",
+    "nombre": "Estrategia",
+    "slug": "estrategia",
+    "descripcion": "Videojuegos que priorizan la planificación táctica y gestión de recursos",
+    "url_filtro": "https://store.steampowered.com/tags/es/Estrategia/?cc=pe"
+  },
+  {
+    "_id": "cat_simulacion",
+    "nombre": "Simulación",
+    "slug": "simulacion",
+    "descripcion": "Videojuegos que recrean sistemas, vehículos o actividades reales",
+    "url_filtro": "https://store.steampowered.com/tags/es/Simuladores/?cc=pe"
+  },
+  {
+    "_id": "cat_deportes",
+    "nombre": "Deportes y Carreras",
+    "slug": "deportes",
+    "descripcion": "Videojuegos competitivos de disciplinas deportivas y automovilismo",
+    "url_filtro": "https://store.steampowered.com/tags/es/Deportes/?cc=pe"
+  },
+  {
+    "_id": "cat_indie",
+    "nombre": "Indie",
+    "slug": "indie",
+    "descripcion": "Software de entretenimiento desarrollado por estudios independientes",
+    "url_filtro": "https://store.steampowered.com/tags/es/Indie/?cc=pe"
+  },
+  {
+    "_id": "cat_otros",
+    "nombre": "Otros Géneros",
+    "slug": "otros",
+    "descripcion": "Títulos multigenéricos, casuales o de categorías especializadas",
+    "url_filtro": "https://store.steampowered.com/search/?cc=pe&l=spanish"
+  }
+]
